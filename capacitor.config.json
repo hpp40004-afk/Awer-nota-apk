@@ -1,0 +1,43 @@
+{
+"appId": "id.awerprinting.nota",
+"appName": "AWER Nota",
+"webDir": "www",
+"bundledWebRuntime": false,
+"server": {
+"androidScheme": "https"
+},
+"android": {
+"allowMixedContent": true,
+"backgroundColor": "#0f172a"
+},
+"plugins": {
+"SplashScreen": {
+"launchShowDuration": 1500,
+"backgroundColor": "#0f172a",
+"showSpinner": false
+}
+}
+}"background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
